@@ -84,6 +84,22 @@ Each business scenario ships as its own self-contained GitHub repository:
 
 - **Online game:** [Pictionary Word Generator](https://pictionarywordgenerators.com/) — 7,000+ free drawing prompts
 
+## Japanese construction & DIY — SumaiTools
+
+[**jp-japanese-unit-converter-cli**](https://github.com/anleeylee/jp-japanese-unit-converter-cli) converts Japanese building units in bulk — m²/tsubo area, shaku/ken and metric lengths with statutory constants, Python CLI for construction and DIY quantity work.
+
+[**jp-diy-batch-estimator-cli**](https://github.com/anleeylee/jp-diy-batch-estimator-cli) batch-estimates Japanese renovation and DIY material quantities offline — area, tsubo, tile, flooring, wallpaper, mortar and lumber weight.
+
+[**jp-material-cost-estimator-cli**](https://github.com/anleeylee/jp-material-cost-estimator-cli) builds offline Japanese estimate workbooks — material price snapshots, 47-prefecture labor rates and 10% consumption tax, every value carrying a provenance label.
+
+[**jp-cut-stock-optimizer-cli**](https://github.com/anleeylee/jp-cut-stock-optimizer-cli) optimizes kerf-aware 1D cutting stock — FFD plus an exact reference solver, cut-list CSV/JSON input and SVG layout output.
+
+[**jp-construction-data-auditor**](https://github.com/anleeylee/jp-construction-data-auditor) audits construction calculator registries offline — schema, provenance, source resolution and archive checks, with a QA report per run.
+
+[**jp-construction-calculator-datasets**](https://github.com/anleeylee/jp-construction-calculator-datasets) publishes the open datasets behind those calculators — labor rates, price snapshots, parameters, sources and specifications.
+
+- **Online calculators:** [SumaiTools](https://sumaitools.com/) — Japanese construction & DIY calculation tools
+
 ## Why these tools
 
 Manual takeoff, estimating and sequence analysis is slow and error-prone — in asphalt paving (dimensions hide inside PDF plans and CAD drawings, requirements hide in long specification documents, delivery tickets rarely match the estimate), in woodworking (cut lists waste board, dealer tallies go unchecked), and in the lab (web tools handle one sequence at a time; hundreds of FASTA records cannot be pasted by hand). Every tool follows the same principles:

@@ -100,6 +100,13 @@ Each business scenario ships as its own self-contained GitHub repository:
 
 - **Online calculators:** [SumaiTools](https://sumaitools.com/) — Japanese construction & DIY calculation tools
 
+## Concrete estimating — ConcreteSketch
+
+[**concrete-batch-takeoff-cli**](https://github.com/anleeylee/concrete-batch-takeoff-cli) is an offline Python CLI for batch concrete takeoff — slabs, aprons, circles and signed cutouts with bag counts, separate ready-mix order rounding and CSV/JSON reports.
+
+- **Live site:** [anleeylee.github.io/concrete-batch-takeoff-cli](https://anleeylee.github.io/concrete-batch-takeoff-cli/)
+- **ConcreteSketch:** [Concrete Sketch](https://concretesketch.com/) — sketch the pour, get the order
+
 ## Why these tools
 
 Manual takeoff, estimating and sequence analysis is slow and error-prone — in asphalt paving (dimensions hide inside PDF plans and CAD drawings, requirements hide in long specification documents, delivery tickets rarely match the estimate), in woodworking (cut lists waste board, dealer tallies go unchecked), and in the lab (web tools handle one sequence at a time; hundreds of FASTA records cannot be pasted by hand). Every tool follows the same principles:

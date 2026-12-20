@@ -105,6 +105,10 @@ Each business scenario ships as its own self-contained GitHub repository:
 [**concrete-batch-takeoff-cli**](https://github.com/anleeylee/concrete-batch-takeoff-cli) is an offline Python CLI for batch concrete takeoff — slabs, aprons, circles and signed cutouts with bag counts, separate ready-mix order rounding and CSV/JSON reports.
 
 - **Live site:** [anleeylee.github.io/concrete-batch-takeoff-cli](https://anleeylee.github.io/concrete-batch-takeoff-cli/)
+
+[**concrete-dispatch-planner-cli**](https://github.com/anleeylee/concrete-dispatch-planner-cli) is an offline Python CLI for multi-pour ready-mix dispatch — fill-first and even-split loads, short-load fees and truck timing, with CSV load tickets and a JSON summary.
+
+- **Live site:** [anleeylee.github.io/concrete-dispatch-planner-cli](https://anleeylee.github.io/concrete-dispatch-planner-cli/)
 - **ConcreteSketch:** [Concrete Sketch](https://concretesketch.com/) — sketch the pour, get the order
 
 ## Why these tools

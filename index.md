@@ -113,6 +113,10 @@ Each business scenario ships as its own self-contained GitHub repository:
 [**concrete-rebar-cutlist-cli**](https://github.com/anleeylee/concrete-rebar-cutlist-cli) is an offline Python CLI for batch rebar grid schedules and kerf-aware stock cutting — nominal #3–#18 bar weights, FFD packing with saw kerf and offcut reuse, element schedules and cut-plan JSON.
 
 - **Live site:** [anleeylee.github.io/concrete-rebar-cutlist-cli](https://anleeylee.github.io/concrete-rebar-cutlist-cli/)
+
+[**concrete-demolition-haul-cli**](https://github.com/anleeylee/concrete-demolition-haul-cli) is an offline Python CLI for weight-limited demolition haul — solid and broken-concrete density presets, trips sized by the lower of payload and box capacity, balanced loads with per-trip volume/weight checks, and CSV/JSON haul manifests.
+
+- **Live site:** [anleeylee.github.io/concrete-demolition-haul-cli](https://anleeylee.github.io/concrete-demolition-haul-cli/)
 - **ConcreteSketch:** [Concrete Sketch](https://concretesketch.com/) — sketch the pour, get the order
 
 ## Why these tools

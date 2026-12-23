@@ -117,6 +117,14 @@ Each business scenario ships as its own self-contained GitHub repository:
 [**concrete-demolition-haul-cli**](https://github.com/anleeylee/concrete-demolition-haul-cli) is an offline Python CLI for weight-limited demolition haul — solid and broken-concrete density presets, trips sized by the lower of payload and box capacity, balanced loads with per-trip volume/weight checks, and CSV/JSON haul manifests.
 
 - **Live site:** [anleeylee.github.io/concrete-demolition-haul-cli](https://anleeylee.github.io/concrete-demolition-haul-cli/)
+
+[**concrete-estimate-workbook-cli**](https://github.com/anleeylee/concrete-estimate-workbook-cli) is an offline Python CLI for multi-estimate concrete pricing — line-level material/labor/delivery items, configurable markup, per-line tax and deposit, retained provenance notes, CSV lines and grouped JSON totals.
+
+- **Live site:** [anleeylee.github.io/concrete-estimate-workbook-cli](https://anleeylee.github.io/concrete-estimate-workbook-cli/)
+
+[**concrete-polygon-takeoff-cli**](https://github.com/anleeylee/concrete-polygon-takeoff-cli) is an offline Python CLI for arbitrary-polygon concrete takeoff — shoelace area, centroid and self-intersection validation, signed add/subtract cutouts, waste, bag counts and separate order rounding, with project CSV/JSON output.
+
+- **Live site:** [anleeylee.github.io/concrete-polygon-takeoff-cli](https://anleeylee.github.io/concrete-polygon-takeoff-cli/)
 - **ConcreteSketch:** [Concrete Sketch](https://concretesketch.com/) — sketch the pour, get the order
 
 ## Why these tools

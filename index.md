@@ -76,7 +76,7 @@ Each business scenario ships as its own self-contained GitHub repository:
 
 [**pictionary-keyword-tracker**](https://github.com/anleeylee/pictionary-keyword-tracker) mines **long-tail Pictionary keywords** ("pictionary words for X"), compares your pages against competitor pages and ranks the next word list / theme page to build — Markdown + JSON content plans, standard library only.
 
-[**pictionary-gsc-monitor**](https://github.com/anleeylee/pictionary-gsc-monitor) monitors **Google Search Console coverage and traffic** — pulls clicks, impressions, queries and page indexing status from the Search Console API, flags not-indexed pages and outputs a weekly Markdown + JSON report, standard library only.
+[**pictionary-gsc-monitor**](https://github.com/anleeylee/pictionary-gsc-monitor) monitors **Google Search Console coverage and traffic** — pulls clicks, impressions, queries and page indexing status, flags not-indexed pages and outputs a weekly Markdown + JSON report, standard library only.
 
 [**pictionary-link-matrix**](https://github.com/anleeylee/pictionary-link-matrix) builds **anchor-text link-building material** for a Pictionary word site — GitHub README / GitHub Pages / Kaggle placement blocks and a cross-platform backlink matrix, with Markdown link hygiene enforced by design, standard library only.
 
@@ -125,6 +125,15 @@ Each business scenario ships as its own self-contained GitHub repository:
 [**concrete-polygon-takeoff-cli**](https://github.com/anleeylee/concrete-polygon-takeoff-cli) is an offline Python CLI for arbitrary-polygon concrete takeoff — shoelace area, centroid and self-intersection validation, signed add/subtract cutouts, waste, bag counts and separate order rounding, with project CSV/JSON output.
 
 - **Live site:** [anleeylee.github.io/concrete-polygon-takeoff-cli](https://anleeylee.github.io/concrete-polygon-takeoff-cli/)
+
+[**concrete-formwork-takeoff-cli**](https://github.com/anleeylee/concrete-formwork-takeoff-cli) is an offline Python CLI for batch formwork takeoff — walls, columns, beams and slab edges with opening/exclusion deductions, over-deduction validation, waste-adjusted contact area and plywood sheet equivalents, with project CSV/JSON output.
+
+- **Live site:** [anleeylee.github.io/concrete-formwork-takeoff-cli](https://anleeylee.github.io/concrete-formwork-takeoff-cli/)
+
+[**concrete-block-wall-takeoff-cli**](https://github.com/anleeylee/concrete-block-wall-takeoff-cli) is an offline Python CLI for multi-wall CMU takeoff — rectangular door/window openings, custom nominal block faces, bond-beam courses, block waste, filled core ratio, grout and 60/80 lb mortar bags, with project CSV/JSON output.
+
+- **Live site:** [anleeylee.github.io/concrete-block-wall-takeoff-cli](https://anleeylee.github.io/concrete-block-wall-takeoff-cli/)
+
 - **ConcreteSketch:** [Concrete Sketch](https://concretesketch.com/) — sketch the pour, get the order
 
 ## Why these tools

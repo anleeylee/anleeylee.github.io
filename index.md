@@ -29,6 +29,10 @@ Each business scenario ships as its own self-contained GitHub repository:
 | [asphalt-field-photo-analyzer](https://github.com/anleeylee/asphalt-field-photo-analyzer) | Pavement distress screening (potholes, cracking, rutting) from site photos |
 | [asphalt-estimate-report-builder](https://github.com/anleeylee/asphalt-estimate-report-builder) | Audit-ready estimate reports (JSON / Markdown / XLSX / PDF) |
 
+[**asphaltcosts-calculators**](https://github.com/anleeylee/asphaltcosts-calculators) is the formula and reference repository behind [AsphaltCosts.com](https://asphaltcosts.com/) — tons, cubic yards, truckloads and material cost from area and thickness, with editable density and every calculator publishing its formula, sources and assumptions.
+
+- **Live site:** [anleeylee.github.io/asphaltcosts-calculators](https://anleeylee.github.io/asphaltcosts-calculators/)
+
 ## Woodworking & lumber — BoardFootCalc
 
 [**boardfootcalc-cut-list-optimizer**](https://github.com/anleeylee/boardfootcalc-cut-list-optimizer) (`bfc-optimize`) turns a woodworking cut list into an optimized, **lowest-waste lumber purchase plan** — TypeScript CLI with board matching, existing-inventory reuse, kerf-aware placement, cost/waste/board-count strategies and printable purchase lists.
@@ -45,6 +49,10 @@ Each business scenario ships as its own self-contained GitHub repository:
 [**quote-project-estimator**](https://github.com/anleeylee/quote-project-estimator) estimates lumber quotes from a cut list — net, gross and charged board feet, 8 billing profiles, species price lists, markup, tax and a shareable HTML quote.
 
 - Companion tools in the same family (sharing one lumber calculation engine): tally & invoice auditing, 2D board cutting layouts, offline lumber inventory and quote/project estimating
+
+[**boardfootcalc-resources**](https://github.com/anleeylee/boardfootcalc-resources) is the resource hub for [Board Foot Calculator](https://boardfootcalc.net/) — browser-local board foot, lumber cost and cut-list calculators, hardwood/log/weight variants, formula guides and lumber size charts.
+
+- **Live site:** [anleeylee.github.io/boardfootcalc-resources](https://anleeylee.github.io/boardfootcalc-resources/)
 
 ## Bioinformatics — BioSyn
 
@@ -64,13 +72,17 @@ Each business scenario ships as its own self-contained GitHub repository:
 
 - Companion tools in the same family: multi-sequence alignment, primer design and genome feature analysis
 
+[**biosyn-calculators**](https://github.com/anleeylee/biosyn-calculators) bundles 32 browser-local molecular biology calculators for [BioSyn](https://biosyn-inc.com/) — molarity, dilution, primer Tm, PCR, cell culture and cloning, each with published formulas and sources; nothing is uploaded to a server.
+
+- **Live site:** [anleeylee.github.io/biosyn-calculators](https://anleeylee.github.io/biosyn-calculators/)
+
 ## Party games — Pictionary word lists
 
 [**pictionary-wordlist-generator**](https://github.com/anleeylee/pictionary-wordlist-generator) batch-generates **themed Pictionary word libraries** (JSON) from a small seed file — difficulty grading (easy / medium / hard), category balancing, brand & sensitive-word filtering and de-duplication for family-safe, drawable party-game prompts.
 
 [**pictionary-wordlist-auditor**](https://github.com/anleeylee/pictionary-wordlist-auditor) audits themed word libraries for **quality and compliance** — in-library & cross-library de-duplication, trademark / brand-name scanning, sensitive-word filtering, length and difficulty validation, with an automatic audit log (JSON + Markdown) that keeps published word counts verifiable.
 
-[**pictionary-page-generator**](https://github.com/anleeylee/pictionary-page-generator) batch-generates **SEO-ready themed Pictionary content pages** (HTML) from word-library JSON — keyword-optimized title/meta, canonical URL, Open Graph tags, JSON-LD schema (WebPage + FAQPage), generator embed block, internal cross-links between every theme page and an automatically rewritten sitemap.xml.
+[**pictionary-page-generator**](https://github.com/anleeylee/pictionary-page-generator) batch-generates **SEO-ready themed Pictionary content pages** (HTML) from word-library JSON — keyword-optimized title/meta, canonical, Open Graph tags, JSON-LD schema (WebPage + FAQPage), generator embed block, internal cross-links between every theme page and an automatically rewritten sitemap.xml.
 
 [**pictionary-seo-scanner**](https://github.com/anleeylee/pictionary-seo-scanner) crawls and audits a Pictionary word site's **SEO health** — on-page title / meta / canonical / Open Graph / JSON-LD completeness, broken-link (404) detection, sitemap-to-page consistency and robots.txt checks, with Markdown + JSON audit reports.
 
@@ -83,6 +95,10 @@ Each business scenario ships as its own self-contained GitHub repository:
 [**pictionary-i18n-generator**](https://github.com/anleeylee/pictionary-i18n-generator) translates **word libraries and content pages into Spanish, German, French and Portuguese** — offline dictionary lookups, language-aware pages with complete hreflang alternate groups, canonical URLs and a hygiene verifier, standard library only.
 
 - **Online game:** [Pictionary Word Generator](https://pictionarywordgenerators.com/) — 7,000+ free drawing prompts
+
+[**pictionarywordgenerators-resources**](https://github.com/anleeylee/pictionarywordgenerators-resources) is the resource hub for [PictionaryWords Generator](https://pictionarywordgenerators.com/) — 7,000+ free drawing prompts across 24 themed lists, difficulty filters, a built-in timer and scoreboard, plus printables and guides.
+
+- **Live site:** [anleeylee.github.io/pictionarywordgenerators-resources](https://anleeylee.github.io/pictionarywordgenerators-resources/)
 
 ## Japanese construction & DIY — SumaiTools
 
@@ -99,6 +115,12 @@ Each business scenario ships as its own self-contained GitHub repository:
 [**jp-construction-calculator-datasets**](https://github.com/anleeylee/jp-construction-calculator-datasets) publishes the open datasets behind those calculators — labor rates, price snapshots, parameters, sources and specifications.
 
 - **Online calculators:** [SumaiTools](https://sumaitools.com/) — Japanese construction & DIY calculation tools
+
+[**sumaitools-calculators**](https://github.com/anleeylee/sumaitools-calculators) is the calculator directory behind [SumaiTools](https://sumaitools.com/) — Japanese construction & DIY estimates converted to retail buying units (25 kg cement bags, 20 kg gravel bags, 15 kg paint cans, 3×6 plywood sheets), every tool showing its formula, reference constants and FAQ.
+
+- **Live site:** [anleeylee.github.io/sumaitools-calculators](https://anleeylee.github.io/sumaitools-calculators/)
+
+[**sumaitools-site-constraints-notes**](https://github.com/anleeylee/sumaitools-site-constraints-notes) records the field constraints and retail-unit conversion notes behind [SumaiTools](https://sumaitools.com/) — saw kerf and straight-cut yield, wallpaper pattern repeat, the 350 kg kei-truck limit, and other between-theory-and-site factors that change material quantities.
 
 ## Concrete estimating — ConcreteSketch
 
@@ -135,6 +157,28 @@ Each business scenario ships as its own self-contained GitHub repository:
 - **Live site:** [anleeylee.github.io/concrete-block-wall-takeoff-cli](https://anleeylee.github.io/concrete-block-wall-takeoff-cli/)
 
 - **ConcreteSketch:** [Concrete Sketch](https://concretesketch.com/) — sketch the pour, get the order
+
+[**concretesketch-calculators**](https://github.com/anleeylee/concretesketch-calculators) is the offline 2D calculator for [ConcreteSketch](https://concretesketch.com/) — sketch a slab or apron on a metric or imperial grid, then get cubic yards/metres, 40/60/80 lb bag counts, truckload splitting and a printable quote PDF, all in the browser with no signup.
+
+- **Live site:** [anleeylee.github.io/concretesketch-calculators](https://anleeylee.github.io/concretesketch-calculators/)
+
+## Construction calculator hub — Buildcalchub
+
+[**buildcalchub-resources**](https://github.com/anleeylee/buildcalchub-resources) is the reference hub for [Buildcalchub](https://buildcalchub.net/) — 45 free construction calculators across 5 trades, each cluster under a documented editorial pipeline with a named editor and a published checklist; reference pricing cites ASTM, ACI, AASHTO and ICPI.
+
+- **Live site:** [anleeylee.github.io/buildcalchub-resources](https://anleeylee.github.io/buildcalchub-resources/)
+
+## Japanese gardening & landscaping — Inoue Zouen
+
+[**inoue-zouen-garden-calculators**](https://github.com/anleeylee/inoue-zouen-garden-calculators) is the calculator guide for [Inoue Zouen](https://inoue-zouen.net/) — Japanese gardening and landscaping quantities in local retail units: garden area in tsubo, gravel 20 kg bags, turf sheet counts, planting spacing and pruning cost ranges, with A/B/C source-reliability grades.
+
+- **Live site:** [anleeylee.github.io/inoue-zouen-garden-calculators](https://anleeylee.github.io/inoue-zouen-garden-calculators/)
+
+## Japanese energy calculators — CleanMarketsWork
+
+[**cleanmarketswork-energy-calculators**](https://github.com/anleeylee/cleanmarketswork-energy-calculators) gathers the free Japanese electricity, solar, battery and EV cost calculators at [CleanMarketsWork](https://cleanmarketswork.com/) — bills, PV yield, battery payback and charging cost shown as low/standard/high ranges, with published formulas, unit definitions and A/B/C source grades.
+
+- **Live site:** [anleeylee.github.io/cleanmarketswork-energy-calculators](https://anleeylee.github.io/cleanmarketswork-energy-calculators/)
 
 ## Why these tools
 

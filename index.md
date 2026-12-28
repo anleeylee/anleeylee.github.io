@@ -76,6 +76,8 @@ Each business scenario ships as its own self-contained GitHub repository:
 
 - **Live site:** [anleeylee.github.io/biosyn-calculators](https://anleeylee.github.io/biosyn-calculators/)
 
+[**awesome-bioinformatics-tools**](https://github.com/anleeylee/awesome-bioinformatics-tools) is a curated bilingual awesome list of [BioSyn](https://biosyn-inc.com/) bioinformatics software, tools and resources across 45 categories — quality control, read trimming, error correction, assembly, alignment, variant calling, annotation, phylogenetics, metagenomics, primer design and databases, each entry linked and annotated.
+
 ## Party games — Pictionary word lists
 
 [**pictionary-wordlist-generator**](https://github.com/anleeylee/pictionary-wordlist-generator) batch-generates **themed Pictionary word libraries** (JSON) from a small seed file — difficulty grading (easy / medium / hard), category balancing, brand & sensitive-word filtering and de-duplication for family-safe, drawable party-game prompts.
@@ -179,6 +181,13 @@ Each business scenario ships as its own self-contained GitHub repository:
 [**cleanmarketswork-energy-calculators**](https://github.com/anleeylee/cleanmarketswork-energy-calculators) gathers the free Japanese electricity, solar, battery and EV cost calculators at [CleanMarketsWork](https://cleanmarketswork.com/) — bills, PV yield, battery payback and charging cost shown as low/standard/high ranges, with published formulas, unit definitions and A/B/C source grades.
 
 - **Live site:** [anleeylee.github.io/cleanmarketswork-energy-calculators](https://anleeylee.github.io/cleanmarketswork-energy-calculators/)
+
+## Freight & logistics — LTLToolkit
+
+[**ltl-freight-class-batch-cli**](https://github.com/anleeylee/ltl-freight-class-batch-cli) is an offline Python CLI for unlimited-row CSV batch LTL density and NMFC 13-tier freight class — metric conversion, pallet-adjusted dimensions and conditional Item 110 aggregates, with CSV/JSON audit reports and next-break scenarios.
+
+- **Live site:** [anleeylee.github.io/ltl-freight-class-batch-cli](https://anleeylee.github.io/ltl-freight-class-batch-cli/)
+- **LTLToolkit:** [LTLToolkit](https://ltltoolkit.com/) — interactive freight class calculator and [methodology](https://ltltoolkit.com/methodology/)
 
 ## Why these tools
 

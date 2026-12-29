@@ -112,7 +112,7 @@ Each business scenario ships as its own self-contained GitHub repository:
 
 [**jp-cut-stock-optimizer-cli**](https://github.com/anleeylee/jp-cut-stock-optimizer-cli) optimizes kerf-aware 1D cutting stock — FFD plus an exact reference solver, cut-list CSV/JSON input and SVG layout output.
 
-[**jp-construction-data-auditor**](https://github.com/anleeylee/jp-construction-data-auditor) audits construction calculator registries offline — schema, provenance, source resolution and archive checks, with a QA report per run.
+[**jp-construction-data-auditor**](https://github.com/anleeylee/jp-construction-data-auditor-cli) audits construction calculator registries offline — schema, provenance, source resolution and archive checks, with a QA report per run.
 
 [**jp-construction-calculator-datasets**](https://github.com/anleeylee/jp-construction-calculator-datasets) publishes the open datasets behind those calculators — labor rates, price snapshots, parameters, sources and specifications.
 
@@ -188,6 +188,11 @@ Each business scenario ships as its own self-contained GitHub repository:
 
 - **Live site:** [anleeylee.github.io/ltl-freight-class-batch-cli](https://anleeylee.github.io/ltl-freight-class-batch-cli/)
 - **LTLToolkit:** [LTLToolkit](https://ltltoolkit.com/) — interactive freight class calculator and [methodology](https://ltltoolkit.com/methodology/)
+
+[**ltl-mixed-pallet-audit-cli**](https://github.com/anleeylee/ltl-mixed-pallet-audit-cli) is an offline Python CLI for batch NMFC Item 640 mixed-pallet audit — commodity weight shares, the 5% qualifying-class pallet-tare test, generic-BOL highest-class exposure compared with itemized rating, positive weight-discrepancy allocation to the highest-classed article, and packaging / BOL / packing-slip / pallet-weight evidence-gap reports, with CSV/JSON outputs.
+
+- **Live site:** [anleeylee.github.io/ltl-mixed-pallet-audit-cli](https://anleeylee.github.io/ltl-mixed-pallet-audit-cli/)
+- **LTLToolkit:** [mixed-pallet freight class calculator](https://ltltoolkit.com/tools/mixed-pallet-freight-class-calculator/) and [methodology](https://ltltoolkit.com/methodology/)
 
 ## Why these tools
 

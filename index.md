@@ -194,6 +194,16 @@ Each business scenario ships as its own self-contained GitHub repository:
 - **Live site:** [anleeylee.github.io/ltl-mixed-pallet-audit-cli](https://anleeylee.github.io/ltl-mixed-pallet-audit-cli/)
 - **LTLToolkit:** [mixed-pallet freight class calculator](https://ltltoolkit.com/tools/mixed-pallet-freight-class-calculator/) and [methodology](https://ltltoolkit.com/methodology/)
 
+[**ltl-cylindrical-density-cli**](https://github.com/anleeylee/ltl-cylindrical-density-cli) is an offline Python CLI for batch drum, roll and pipe-bundle freight density — NMFC circumscribed-square D² × L billing cube, πr² method error comparison (circle/square area ratio π/4), metric inputs and palletized-rectangular handling-unit switching, with per-unit class and audit-ready CSV/JSON outputs.
+
+- **Live site:** [anleeylee.github.io/ltl-cylindrical-density-cli](https://anleeylee.github.io/ltl-cylindrical-density-cli/)
+- **LTLToolkit:** [cylindrical freight density calculator](https://ltltoolkit.com/tools/cylindrical-freight-density-calculator/) and [methodology](https://ltltoolkit.com/methodology/)
+
+[**ltl-trailer-layout-cli**](https://github.com/anleeylee/ltl-trailer-layout-cli) is an offline Python CLI for multi-pallet, multi-type trailer floor planning — straight vs 90-degree rotated row comparison, stackable-unit pairing, occupied rows, linear feet, cube and weight-per-linear-foot, trailer overflow flags and configurable 10/12/14-foot review thresholds, with CSV/JSON outputs.
+
+- **Live site:** [anleeylee.github.io/ltl-trailer-layout-cli](https://anleeylee.github.io/ltl-trailer-layout-cli/)
+- **LTLToolkit:** [linear feet freight calculator](https://ltltoolkit.com/tools/linear-feet-freight-calculator/) and [methodology](https://ltltoolkit.com/methodology/)
+
 ## Why these tools
 
 Manual takeoff, estimating and sequence analysis is slow and error-prone — in asphalt paving (dimensions hide inside PDF plans and CAD drawings, requirements hide in long specification documents, delivery tickets rarely match the estimate), in woodworking (cut lists waste board, dealer tallies go unchecked), and in the lab (web tools handle one sequence at a time; hundreds of FASTA records cannot be pasted by hand). Every tool follows the same principles:

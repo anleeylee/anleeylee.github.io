@@ -204,6 +204,11 @@ Each business scenario ships as its own self-contained GitHub repository:
 - **Live site:** [anleeylee.github.io/ltl-trailer-layout-cli](https://anleeylee.github.io/ltl-trailer-layout-cli/)
 - **LTLToolkit:** [linear feet freight calculator](https://ltltoolkit.com/tools/linear-feet-freight-calculator/) and [methodology](https://ltltoolkit.com/methodology/)
 
+[**ltl-reclass-invoice-audit-cli**](https://github.com/anleeylee/ltl-reclass-invoice-audit-cli) is an offline Python CLI for corrected-bill (reclass/reweigh) reconciliation — recompute density and class from terminal dimensions and weight, compare original versus rebilled charges by normalized charge code, separate measurement, classification and accessorial changes, generate a missing-evidence checklist and an editable Markdown dispute draft, with CSV/JSON outputs.
+
+- **Live site:** [anleeylee.github.io/ltl-reclass-invoice-audit-cli](https://anleeylee.github.io/ltl-reclass-invoice-audit-cli/)
+- **LTLToolkit:** [guide to avoiding reclass and reweigh fees](https://ltltoolkit.com/guides/avoid-ltl-reclass-reweigh-fees/) and [methodology](https://ltltoolkit.com/methodology/)
+
 ## Why these tools
 
 Manual takeoff, estimating and sequence analysis is slow and error-prone — in asphalt paving (dimensions hide inside PDF plans and CAD drawings, requirements hide in long specification documents, delivery tickets rarely match the estimate), in woodworking (cut lists waste board, dealer tallies go unchecked), and in the lab (web tools handle one sequence at a time; hundreds of FASTA records cannot be pasted by hand). Every tool follows the same principles:

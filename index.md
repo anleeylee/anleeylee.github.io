@@ -209,6 +209,11 @@ Each business scenario ships as its own self-contained GitHub repository:
 - **Live site:** [anleeylee.github.io/ltl-reclass-invoice-audit-cli](https://anleeylee.github.io/ltl-reclass-invoice-audit-cli/)
 - **LTLToolkit:** [guide to avoiding reclass and reweigh fees](https://ltltoolkit.com/guides/avoid-ltl-reclass-reweigh-fees/) and [methodology](https://ltltoolkit.com/methodology/)
 
+[**ltl-bol-document-generator-cli**](https://github.com/anleeylee/ltl-bol-document-generator-cli) is an offline Python CLI for batch LTL BOL and shipment-document generation — auditable Markdown/HTML bills of lading, per-unit unrounded-density class proof, mixed-pallet commodity, pallet-tare and Item 640 documentation sections, and a manifest CSV with review flags; standard library only, with CSV/JSON and document outputs.
+
+- **Live site:** [anleeylee.github.io/ltl-bol-document-generator-cli](https://anleeylee.github.io/ltl-bol-document-generator-cli/)
+- **LTLToolkit:** [Item 640 mixed pallet rule guide](https://ltltoolkit.com/guides/item-640-mixed-pallet-rule/) and [methodology](https://ltltoolkit.com/methodology/)
+
 ## Why these tools
 
 Manual takeoff, estimating and sequence analysis is slow and error-prone — in asphalt paving (dimensions hide inside PDF plans and CAD drawings, requirements hide in long specification documents, delivery tickets rarely match the estimate), in woodworking (cut lists waste board, dealer tallies go unchecked), and in the lab (web tools handle one sequence at a time; hundreds of FASTA records cannot be pasted by hand). Every tool follows the same principles:
